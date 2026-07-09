@@ -1,0 +1,1 @@
+ uvicorn app:app --reload run with this commamd
